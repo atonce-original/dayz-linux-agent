@@ -4,7 +4,7 @@ Thin agent for erapulsar DayZ hosting platform.
 
 ## Installation
 
-Get your install command from the [erapulsar admin panel](https://tools.erapulsar.store).
+Get your install command from the [erapulsar admin panel]().
 
 ## What this agent does
 
